@@ -24,6 +24,9 @@ namespace DrinkChoice
         {
             InitializeComponent();
             restCtrl.DataContext = new Restaurant("The Eating Food Place");
+
+            // now I can call LoadChoices to populate the control
+            restCtrl.LoadChoices();
         }
     }
 }
